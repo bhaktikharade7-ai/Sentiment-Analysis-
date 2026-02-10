@@ -1,0 +1,34 @@
+print("Simple Sentiment Analysis")
+
+anger = ["angry", "mad", "hate", "furious", "annoying", "rage", "upset", "terrible"]
+sad = ["sad", "cry", "lonely", "bad", "low", "miss", "tired"]
+happy = ["happy", "smiling", "good", "great", "enjoy", "positive", "love", "nice"]
+confused = ["confused", "unclear", "lost", "unsure", "puzzling", "decide", "complicated"]
+anxious = ["nervous", "worried", "anxious", "scared", "tension", "stressed", "overthinking"]
+excited = ["excited", "amazing", "thrilled", "fun", "energy", "wonderful", "eager"]
+depressed = ["empty", "hopeless", "numb", "broken", "meaningless", "dark", "energy"]
+joyful = ["joyful", "blessed", "cheerful", "delighted", "perfect", "peaceful", "thankful"]
+
+text = input("Enter a sentence: ").lower()
+words = text.split()
+
+emotion = "Emotion not recognized"
+for w in words:
+    if w in anger:
+        emotion = "Anger"
+    elif w in sad:
+        emotion = "Sad"
+    elif w in happy:
+        emotion = "Happy"
+    elif w in confused:
+        emotion = "Confused"
+    elif w in anxious:
+        emotion = "Anxious"
+    elif w in excited:
+        emotion = "Excited"
+    elif w in depressed:
+        emotion = "Depressed"
+    elif w in joyful:
+        emotion = "Joyful"
+
+print("Detected Emotion:", emotion)
